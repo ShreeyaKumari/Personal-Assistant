@@ -1,0 +1,6 @@
+{
+  "name": "Personal AI Secretary",
+  "description": "An AI-powered daily task scheduler that breaks down big goals into actionable plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Plan Generation", "Behavioral Personalization"]
+}
